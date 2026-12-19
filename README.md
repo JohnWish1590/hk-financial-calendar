@@ -8,9 +8,21 @@
 
 文件名保留 `2026` 是为了兼容现有订阅。**已通过 URL 订阅的人无需重新添加**；客户端刷新后会在原日历里看到 2027 条目。刷新间隔取决于客户端。一次性导入文件不会自动更新。
 
-- **Google Calendar**：[添加网址订阅](https://support.google.com/calendar/answer/37100?hl=zh-Hans)（网页版「其他日历」→「通过网址」）。
-- **Apple Calendar**：[添加日历订阅](https://support.apple.com/guide/calendar/subscribe-to-calendars-icl1022/mac)（Mac「文件」→「新建日历订阅」；iPhone「日历」→「添加日历」→「添加订阅日历」）。
-- **Outlook**：在「添加日历」选择「从 Web 订阅」，粘贴原网址。
+### iPhone / iPad（苹果自带日历）
+
+1. 复制上方订阅地址。在「日历」App 打开日历列表，选择「添加日历」→「添加订阅日历」。
+2. 粘贴地址。iOS 26 及更新版本点「查找」，较早版本点「订阅」。
+3. 名称可填「港股交易日历」。账户选「iCloud」可同步到登录同一 Apple 账户的设备，最后点「完成」或「添加」。[Apple 官方说明](https://support.apple.com/zh-cn/102301)
+
+### 安卓（Android）
+
+- **用 Google 日历：**在电脑上打开 [Google 日历网页版](https://calendar.google.com/)，选择左侧「其他日历」旁的「＋」→「通过网址添加」，粘贴上方地址。手机用同一个 Google 账号打开 Google 日历，在左上角菜单勾选这份日历。手机 App 里不能直接用网址新建订阅。[Google 官方说明](https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DDesktop&hl=zh-Hans)
+- **不用 Google 日历：**可用 [ICSx⁵](https://f-droid.org/zh_Hans/packages/at.bitfire.icsdroid/)。打开后点「＋」，粘贴上方地址并继续，选择名称和颜色后保存；然后在手机日历里勾选这份日历。手机需要能打开订阅地址才能同步。[ICSx⁵ 使用说明](https://icsx5.bitfire.at/usage/)
+
+### 电脑
+
+- **Mac：**在「日历」选「文件」→「新建日历订阅」，粘贴上方地址。
+- **Outlook 网页版：**在「添加日历」选择「从 Web 订阅」，粘贴上方地址。
 
 ## 时间和覆盖范围
 
