@@ -1157,18 +1157,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:half-20270205@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
 SUMMARY:港股半日市｜农历新年前夕
 DTSTART;TZID=Asia/Hong_Kong:20270205T090000
 DTEND;TZID=Asia/Hong_Kong:20270205T121000
 DESCRIPTION:持续交易 12:00 结束；适用证券的收市竞价 12:00 
  开始，12:08–12:10 随机收市。 港股现货半日交易已纳入
- 正常交收。 按两地假期推算，港股通预计全天暂停；以
- 沪深交易所通知为准。\n02-06 至 02-09 连续 4 个日历日无
- 港股现货交易（含周末）；02-10 复市。
+ 正常交收。 港股通全天暂停，02-15 恢复交易；港股通清
+ 算交收按中国结算安排。\n02-06 至 02-09 连续 4 个日历日
+ 无港股现货交易（含周末）；02-10 复市。
 URL:https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Noti
- ces/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_077_2026.pdf
+ ces/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_203_2026.pdf
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1204,45 +1204,48 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270210@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270210T090000
 DTEND;TZID=Asia/Hong_Kong:20270210T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270211@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270211T090000
 DTEND;TZID=Asia/Hong_Kong:20270211T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270212@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270212T090000
 DTEND;TZID=Asia/Hong_Kong:20270212T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:expiry-20270225@hk-stock-cal-2027
@@ -1473,45 +1476,48 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270503@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270503T090000
 DTEND;TZID=Asia/Hong_Kong:20270503T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270504@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270504T090000
 DTEND;TZID=Asia/Hong_Kong:20270504T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270505@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270505T090000
 DTEND;TZID=Asia/Hong_Kong:20270505T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-20270513@hk-stock-cal-2027
@@ -1777,17 +1783,18 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20270915@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20270915T090000
 DTEND;TZID=Asia/Hong_Kong:20270915T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-20270916@hk-stock-cal-2027
@@ -1873,45 +1880,48 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20271004@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20271004T090000
 DTEND;TZID=Asia/Hong_Kong:20271004T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20271005@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20271005T090000
 DTEND;TZID=Asia/Hong_Kong:20271005T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20271006@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20271006T090000
 DTEND;TZID=Asia/Hong_Kong:20271006T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eve-20271007@hk-stock-cal-2027
@@ -1934,17 +1944,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:southbound-20271007@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
-SUMMARY:待确认｜港股通预计暂停，港股现货照常
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
+SUMMARY:港股通暂停｜港股现货照常
 DTSTART;TZID=Asia/Hong_Kong:20271007T090000
 DTEND;TZID=Asia/Hong_Kong:20271007T161000
-DESCRIPTION:根据内地及香港官方假期推算。以沪深交易所最
- 终通知为准；此项无提醒。
-URL:https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/con
- tent_7085101.htm
+DESCRIPTION:根据2026年12月23日发布的沪深港股通全年交易日
+ 安排，沪深港股通全天暂停，港股现货照常交易；此项
+ 无内置提醒。
+URL:https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841
+ 967.shtml
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-20271008@hk-stock-cal-2027
@@ -2072,18 +2083,18 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:half-20271224@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
 SUMMARY:港股半日市｜圣诞前夕
 DTSTART;TZID=Asia/Hong_Kong:20271224T090000
 DTEND;TZID=Asia/Hong_Kong:20271224T121000
 DESCRIPTION:持续交易 12:00 结束；适用证券的收市竞价 12:00 
  开始，12:08–12:10 随机收市。 港股现货半日交易已纳入
- 正常交收。 港股通是否开放及其交收安排以沪深交易所
- 通知为准。\n12-25 至 12-27 连续 3 个日历日无港股现货交
- 易（含周末）；12-28 复市。
+ 正常交收。 港股通上午开放、下午暂停；港股通清算交
+ 收按中国结算安排。\n12-25 至 12-27 连续 3 个日历日无港
+ 股现货交易（含周末）；12-28 复市。
 URL:https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Noti
- ces/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_077_2026.pdf
+ ces/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_203_2026.pdf
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2126,18 +2137,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:month-20271231@hk-stock-cal-2027
-DTSTAMP:20261219T131259Z
-SEQUENCE:0
+DTSTAMP:20261225T074412Z
+SEQUENCE:1
 SUMMARY:港股年末（兼季末）观察｜新年前夕半日市
 DTSTART;TZID=Asia/Hong_Kong:20271231T090000
 DTEND;TZID=Asia/Hong_Kong:20271231T121000
 DESCRIPTION:12 月最后一个港股现货交易日。基金是否调仓及
  实际方向以各产品披露为准。持续交易 12:00 结束；适用
  证券的收市竞价 12:00 开始，12:08–12:10 随机收市。 港股
- 现货半日交易已纳入正常交收；南向安排以当年通知为
- 准。
+ 现货半日交易已纳入正常交收；港股通上午开放、下午
+ 暂停；港股通清算交收按中国结算安排。
 URL:https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Noti
- ces/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_077_2026.pdf
+ ces/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_203_2026.pdf
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

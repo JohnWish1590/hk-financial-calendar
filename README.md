@@ -30,7 +30,7 @@
 - 定时条目从 09:00 提醒（并非持续交易开市时间）。现货持续交易 09:30 开始；正常交易日 16:00 结束，半日市 12:00 结束。适用证券随后进入收市竞价，分别在 16:08–16:10 或 12:08–12:10 随机收市。
 - 2026 半日市：02-16、12-24、12-31，不设港股现货交收。2027 半日市：02-05、12-24、12-31；港股现货半日交收由 2027-01-29 生效，南向交收另看公告。
 - 覆盖港股工作日休市、半日市、连续至少三个日历日休市前的最后一个交易日、每月最后交易日、主要月度股指衍生品、指数检讨及港股开市但南向暂停的日期。并列事项可在同一天出现；没有对所有衍生品或指数产品逐一列日。
-- 2027 恒指／恒生科技指数、富时香港指数为按已公开规则推算；2027 南向暂停为按两地假期推算，未视为交易所公告。待确认条目不设内置提醒。MSCI 公布的是生效日，日历亦注明前一港股交易日的收盘实施口径。
+- 2027 恒指／恒生科技指数、富时香港指数为按已公开规则推算，待确认条目不设内置提醒。2027 港股通已按 2026 年 12 月 23 日正式通知核实：11 个港股正常开市日南向全天暂停，另有 02-05 港股半日市南向全天暂停（02-15 恢复）；12-24、12-31 南向仅上午开放。南向清算交收按中国结算安排。MSCI 公布的是生效日，日历亦注明前一港股交易日的收盘实施口径。
 - 月末、季末是日历节点，不代表基金一定调仓。订阅客户端可能忽略内置提醒，可按需设置。
 
 ## 官方出处
@@ -38,7 +38,7 @@
 - 港股现货：[2026 假期](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf)、[2027 假期](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_077_2026.pdf)、[交易时段](https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en)、[半日交收](https://www.hkex.com.hk/News/Market-Communications/2026/261127news?sc_lang=en)。
 - 月度衍生品：[2026 附件 II](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2025/MO_DT_120_25_e.pdf#page=5)、[2027 附件 II](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_134_26_e.pdf#page=5)。
 - 指数：[MSCI 检讨日期](https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf#page=1)、[恒生指数公司实施规则](https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/notices/content/20260612T170011.pdf#page=1)、[富时香港股票指数系列编制规则](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/ground-rules/ftse-hong-kong-equity-index-series-ground-rules.pdf#page=11)。
-- 南向：[2026 上交所通知](https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20251222_10802519.shtml)、[推算 2027 所用的内地假期](https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm)。
+- 南向：[2026 上交所通知](https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20251222_10802519.shtml)、[2027 上交所通知](https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261223_10841967.shtml)、[2027 港交所沪深港通日历通告](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_203_2026.pdf)。
 
 <details>
 <summary>展开：2026 原有 35 条逐项复核</summary>
